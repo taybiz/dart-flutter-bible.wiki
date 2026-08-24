@@ -8,7 +8,7 @@
 
 | Doc | Section |
 |---|---|
-| [00 — Compact](https://github.com/taybiz/dart-flutter-bible/blob/main/docs/00-compact.md) | Condensed bot-readable blob of the whole bible — ingest this first (~1K tokens) |
+| [00 — Compact](https://github.com/taybiz/dart-flutter-bible/blob/main/docs/00-compact.md) | Bot-only ingest blob — **do not hand-edit**; regenerate from the human docs |
 | [01 — Architecture](Architecture) | The bulls-eye, the four laws, the two-adapter rule |
 | [02 — Toolchain & Melos](Toolchain-and-Melos) | SDK range, melos 7 + pub workspaces (`melos.yaml` is a bad smell) |
 | [03 — Repository Topology](Repository-Topology) | One-workspace repo vs core-repo + UI-repo; the application layer as facade |
