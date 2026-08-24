@@ -8,18 +8,19 @@
 
 | Doc | Section |
 |---|---|
-| [01 — Architecture](docs/01-architecture.md) | The bulls-eye, the four laws, the two-adapter rule |
-| [02 — Toolchain & Melos](docs/02-toolchain.md) | SDK range, melos 7 + pub workspaces (`melos.yaml` is a bad smell) |
-| [03 — Repository Topology](docs/03-topology.md) | One-workspace repo vs core-repo + UI-repo; the application layer as facade |
-| [04 — Functional Core](docs/04-functional-core.md) | fpdart, typed failures, equatable, no exceptions inside the bulls-eye |
-| [05 — Persistence](docs/05-persistence.md) | Drift for sqlite3, sembast for file stores, contract suites, in-memory testing |
-| [06 — Testing](docs/06-testing.md) | shouldly "should be" idiom, Given/When/Then, mocktail, layer matrix |
-| [07 — Builders & Codegen](docs/07-builders.md) | Avoid, except drift — sealed classes + records over freezed |
-| [08 — Flutter Ring](docs/08-flutter-ring.md) | Widgets talk only to use cases; exceptions live here and only here |
-| [09 — Bootstrap Checklist](docs/09-bootstrap-checklist.md) | New project, from workspace to green CI |
-| [10 — Review Checklist](docs/10-review-checklist.md) | The questions every review answers |
-| [11 — Decisions & Roadmap](docs/11-decisions.md) | Settled doctrine (Riverpod, DI, navigation) + roadmap |
-| [12 — Sources of Truth](docs/12-sources.md) | Packages, docs, reference implementation |
+| [00 — Compact](https://github.com/taybiz/dart-flutter-bible/blob/main/docs/00-compact.md) | Condensed bot-readable blob of the whole bible — ingest this first (~1K tokens) |
+| [01 — Architecture](Architecture) | The bulls-eye, the four laws, the two-adapter rule |
+| [02 — Toolchain & Melos](Toolchain-and-Melos) | SDK range, melos 7 + pub workspaces (`melos.yaml` is a bad smell) |
+| [03 — Repository Topology](Repository-Topology) | One-workspace repo vs core-repo + UI-repo; the application layer as facade |
+| [04 — Functional Core](Functional-Core) | fpdart, typed failures, equatable, no exceptions inside the bulls-eye |
+| [05 — Persistence](Persistence) | Drift for sqlite3, sembast for file stores, contract suites, in-memory testing |
+| [06 — Testing](Testing) | shouldly "should be" idiom, Given/When/Then, mocktail, layer matrix |
+| [07 — Builders & Codegen](Builders-and-Codegen) | Avoid, except drift — sealed classes + records over freezed |
+| [08 — Flutter Ring](Flutter-Ring) | Widgets talk only to use cases; exceptions live here and only here |
+| [09 — Bootstrap Checklist](Bootstrap-Checklist) | New project, from workspace to green CI |
+| [10 — Review Checklist](Review-Checklist) | The questions every review answers |
+| [11 — Decisions & Roadmap](Decisions-and-Roadmap) | Settled doctrine (Riverpod, DI, navigation) + roadmap |
+| [12 — Sources of Truth](Sources-of-Truth) | Packages, docs, reference implementation |
 
 ## Wiki
 
@@ -29,7 +30,7 @@ The wiki is **auto-synced from `docs/` on every push to `main`** by the `wiki-sy
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](https://github.com/taybiz/dart-flutter-bible/blob/main/LICENSE).
 
 ---
 [Back to the repo](https://github.com/taybiz/dart-flutter-bible)
