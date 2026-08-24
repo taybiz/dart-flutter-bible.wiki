@@ -20,7 +20,7 @@
 | [09 — Bootstrap Checklist](Bootstrap-Checklist) | New project, from workspace to green CI |
 | [10 — Review Checklist](Review-Checklist) | The questions every review answers |
 | [11 — Decisions & Roadmap](Decisions-and-Roadmap) | Settled doctrine (Riverpod, DI, navigation) + roadmap |
-| [12 — Sources of Truth](Sources-of-Truth) | Packages, docs, reference implementation |
+| [12 — Sources of Truth](Sources-of-Truth) | Canonical packages and docs |
 
 ## Wiki
 
