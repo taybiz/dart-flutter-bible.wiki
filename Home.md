@@ -21,6 +21,8 @@
 | [10 — Review Checklist](Review-Checklist) | The questions every review answers |
 | [11 — Decisions & Roadmap](Decisions-and-Roadmap) | Settled doctrine (Riverpod, DI, navigation) + roadmap |
 | [12 — Sources of Truth](Sources-of-Truth) | Canonical packages and docs |
+| [13 — Config & Settings](docs/13-config-and-settings.md) | CLI/TUI config precedence, env, defaults |
+| [Repo-doc templates](templates/README.md) | Copyable AGENTS/BACKLOG/CHANGELOG scaffolds per topology |
 
 ## Wiki
 
