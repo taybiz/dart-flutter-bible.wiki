@@ -21,7 +21,7 @@
 | [10 — Review Checklist](Review-Checklist) | The questions every review answers |
 | [11 — Decisions & Roadmap](Decisions-and-Roadmap) | Settled doctrine (state management, DI, navigation) + roadmap |
 | [12 — Sources of Truth](Sources-of-Truth) | Canonical packages and docs |
-| [13 — Config & Settings](docs/13-config-and-settings.md) | CLI/TUI config precedence, env, defaults |
+| [13 — Config & Settings](Config-and-Settings) | CLI/TUI config precedence, env, defaults |
 | [Repo-doc templates](templates/README.md) | Copyable AGENTS/queue/CHANGELOG/README scaffolds per topology |
 
 ## Wiki

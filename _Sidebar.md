@@ -12,3 +12,4 @@
 - [Review Checklist](Review-Checklist)
 - [Decisions & Roadmap](Decisions-and-Roadmap)
 - [Sources of Truth](Sources-of-Truth)
+- [Config & Settings](Config-and-Settings)
